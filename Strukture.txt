@@ -1,0 +1,7 @@
+dcr-max-bots/
+├── totbot/                          # отдельная папка для каждого бота
+│   ├── bot.js
+│   ├── categories.js
+│   └── .env
+├── docker-compose.yml
+└── README.md
